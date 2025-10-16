@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Manajemen Transportasi</title>
+</head>
+<body>
+  <h2>Sistem Manajemen Transportasi</h2>
+
+  <h3>Input Pelanggan</h3>
+  <label>Nama: </label>
+  <input type="text" id="nama"><br><br>
+
+  <label>Nomor Telepon: </label>
+  <input type="text" id="nomor"><br><br>
+
+  <label>Kendaraan yang Disewa: </label>
+  <input type="text" id="kendaraan" placeholder="Contoh: Mobil, Motor, Truk"><br><br>
+
+  <button onclick="tambahPelanggan()">Tambah Pelanggan</button>
+
+  <hr>
+
+  <h3>Filter Berdasarkan Kendaraan</h3>
+  <input type="text" id="filterKendaraan" placeholder="Cari kendaraan...">
+  <button onclick="filterPelanggan()">Filter</button>
+  <button onclick="resetFilter()">Tampilkan Semua</button>
+
+  <h3>Daftar Pelanggan yang Menyewa Kendaraan:</h3>
+  <div id="daftarPelanggan"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
